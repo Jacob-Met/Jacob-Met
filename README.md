@@ -1,45 +1,45 @@
-<img alt="Jacob Metoyer. Researcher. Observe, model, question. Close-up of a katana blade and its temper line, rendered with Hamon Engine." src="./assets/profile-banner.webp" width="100%">
+<img alt="Jacob Metoyer. Researcher and Founder of HAMON. Close-up of a katana blade and its temper line, rendered with Hamon Engine." src="./assets/profile-banner.webp" width="100%">
 
-## Hi, I'm Jacob.
+## Jacob Metoyer
 
-CS + physics at Cal State Long Beach (biology minor), BUILD Scholar working toward MD/PhD training. I'm a researcher: I ask how we observe a system, test an idea, and learn from what doesn't fit. I do that in academic labs and independently through [Hamon](https://hamon.works/), where I direct AI agents to build engines, worlds and instruments. Checks come before claims: runnable demos, public source where possible, and explicit limits.
+**Researcher & Founder of [HAMON](https://hamon.works/)** · CS + physics at Cal State Long Beach (biology minor), BUILD Scholar.
 
-### Research
+I am a researcher first and foremost: I ask how we observe a system, test an idea, and learn from what doesn't fit. My independent frontier lab **[Hamon](https://hamon.works/)** (*Tools for AI. Experiences for people.*) builds multi-agent coordination planes, compounding procedural memory, deterministic simulation engines, and automated verification systems—alongside collaborative academic work in human movement and neurobiology.
 
-**What can AI agents actually build, and how do you know it's good?**
-- **Hamon Engine** *(private source)*: a Rust + wgpu engine built for AI agents to drive, with typed ECS commands, deterministic replay and agent control. Quality is held by numeric gates rather than eyeballed renders: a humanoid character creator, and native animation and drawing tools.
-- **[Wildside](https://jacobmetoyer.com/wildside/)**: turning a real place into a painted world you can walk through. Playable in the browser.
-- **Agent systems at scale**: coordinating many autonomous agents on real work, and measuring what they produce.
+Checks come before claims: runnable demos, public source where possible, and explicit limits.
 
-**How do we tell explanations apart?**
-- **[WORLDLAW](https://github.com/Jacob-Met/worldlaw)**: competing models that fit the same data, and the measurement that would separate them.
-- **[NULLGARDEN](https://github.com/Jacob-Met/nullgarden)**: executable negative controls for scientific ML. Does that AUC survive when the signal is removed?
-- **[Kernel Garden](https://jacobmetoyer.com/research/#kernel-garden)**: can a faster GPU kernel keep the right answer? Generated candidates, run on a real GPU, checked independently.
-- **Computational memory**: when should a system change what it remembers?
+### Hamon Research & Systems
 
-**How do bodies move, and how do we measure it?**
-- **Gait and rehabilitation**: participant sessions, motion-capture marker labeling, and fixes to gait-analysis code.
-- **[CaptureSuite](https://github.com/Jacob-Met/CaptureSuite)**: multimodal research capture built for that kind of session.
-- **Behavioral neurobiology** and **protein molecular dynamics**: scoring and checking behavior tracking by hand, and plausibility checks on simulated protein structures.
+- **[Renpō](https://hamon.works/#tools)** *(private)*: Distributed multi-agent coordination plane and execution substrate directing 120–150+ concurrent frontier agents daily across engines, worlds, and open-source software with visual and deterministic verification gates.
+- **[HAMON Engine](https://hamon.works/#tools)** *(private)*: Rust + WebGPU / Vulkan / Metal / UE 5.8 engine built natively for autonomous agents and players—typed ECS commands, parametric architecture, sewn garments, physical-modeling waveguide audio, Rapier physics, and deterministic replay.
+- **Compounding Procedural Memory & Model Research**: Investigating how autonomous agents revise, retain, and generalize procedural memory (`hamon-memory-research`) and test new model representations (`hamon-model-research`).
+- **[Operation WOWKILLER: The Hearth](https://tornadozw.itch.io/operation-wowkiller)**: Persistent simulated world across Ashmere, Saltwake, and Far Valley (Windows UE 5.8 + `<25 MB` browser build at [play.hamon.works](https://play.hamon.works)).
+- **[Slipstream](https://hamon.works/#experiences)**: Live geolocation-aided 3D street reconstruction and spatial co-presence.
+- **[Kernel Garden](https://jacobmetoyer.com/research/#kernel-garden)**: Automated GPU kernel evolution—generate competing CUDA kernels, run on real hardware, and drop any candidate that fails independent numerical checks.
+- **[WORLDLAW](https://github.com/Jacob-Met/worldlaw)** & **[NULLGARDEN](https://github.com/Jacob-Met/nullgarden)**: Causal/compositional model discovery and executable negative controls for scientific ML.
 
-**Worlds and stories**
-- **[Spire of Octaves](https://spireofoctaves.com/)**: my fiction world, growing into games and stories.
+### Academic & Collaborative Research
 
-Lab contributions are collaborative. Synthetic demos are not evidence of clinical validity. More at [jacobmetoyer.com](https://jacobmetoyer.com/research/).
+- **Gait & rehabilitation**: Participant sessions, motion-capture marker labeling, and fixes to gait-analysis code.
+- **[CaptureSuite](https://github.com/Jacob-Met/CaptureSuite)**: Windows-first multimodal research capture: daemon, versioned worker plugins, sealed sessions, PySide6 UI.
+- **Behavioral neurobiology & protein molecular dynamics**: Manual behavior-tracking verification and physical plausibility checks on simulated protein structures.
+
+### Worlds & Fiction
+
+- **[Spire of Octaves](https://spireofoctaves.com/)**: Vertical fantasy universe and upcoming game *Echo* built in the HAMON Engine.
 
 ### Selected public work
 
 | Project | What it is |
 |---|---|
 | [**CaptureSuite**](https://github.com/Jacob-Met/CaptureSuite) | Windows-first multimodal research capture: daemon, versioned worker plugins, sealed sessions, PySide6 UI. |
-| [**WORLDLAW**](https://github.com/Jacob-Met/worldlaw) | Compare competing models of a physical system and choose the measurement that separates them. Synthetic instruments by default. |
+| [**WORLDLAW**](https://github.com/Jacob-Met/worldlaw) | Compare competing models of a physical system and choose the measurement that separates them. |
 | [**NULLGARDEN**](https://github.com/Jacob-Met/nullgarden) | Executable negative controls for scientific ML: does that AUC survive when the signal is removed? |
-| [**RecallWeave**](https://jacobmetoyer.com/RecallWeave/explore.html) | Browser-only learning toolkit with a transparent Bayesian learner; no learning-gain claim. |
-| [**TowerOps**](https://jacobmetoyer.com/TowerOps/airspace/) | Synthetic ATC conflict-awareness and bounded-agent research demo; not operational ATC. |
-| [**Ledgerly**](https://jacobmetoyer.com/ledgerly/) | Invoice and payout copilot for freelancers with a human approval gate, on the PayPal Sandbox (PayPal AI Hackathon, Nov 2026). |
-| [**TestPilot**](https://github.com/Jacob-Met/testpilot) | Agent that writes, runs and repairs regression tests for a diff (Nebius × NVIDIA hackathon). |
-| [**CanvasPilot**](https://github.com/Jacob-Met/canvaspilot) | MCP server + CLI for Canvas LMS that rides your existing browser session. |
+| [**Multi-agent Fan-out Engine**](https://github.com/Jacob-Met/multi-agent-fanout-engine) | Dependency plans, SQLite dispatch queue, and recovery that reconciles state. |
+| [**RecallWeave**](https://jacobmetoyer.com/RecallWeave/explore.html) | Browser-only learning toolkit with a transparent Bayesian learner. |
+| [**TowerOps**](https://jacobmetoyer.com/TowerOps/airspace/) | Synthetic ATC conflict-awareness and bounded-agent research demo. |
+| [**Ledgerly**](https://jacobmetoyer.com/ledgerly/) | Invoice and payout copilot for freelancers with a human approval gate (PayPal AI Hackathon). |
+| [**TestPilot**](https://github.com/Jacob-Met/testpilot) | Agent that writes, runs, and repairs regression tests for a diff. |
+| [**CanvasPilot**](https://github.com/Jacob-Met/canvaspilot) | MCP server + CLI for Canvas LMS riding an existing browser session. |
 
-**Also:** [Experimental Earth](https://github.com/Jacob-Met/experimental-earth) · [household-ledger-mcp](https://github.com/Jacob-Met/household-ledger-mcp) · [Longwater](https://jacobmetoyer.com/longwater-browser-demo/) · [ReturnBy](https://jacobmetoyer.com/returnby/) · [more demos](https://jacobmetoyer.com/demos/) and small prototypes in [repositories](https://github.com/Jacob-Met?tab=repositories)
-
-**[jacobmetoyer.com](https://jacobmetoyer.com/)** · [hamon.works](https://hamon.works/) · [LinkedIn](https://www.linkedin.com/in/jacob-metoyer-15b701352)
+**[jacobmetoyer.com](https://jacobmetoyer.com/)** · **[hamon.works](https://hamon.works/)** · **[spireofoctaves.com](https://spireofoctaves.com/)** · **[LinkedIn](https://www.linkedin.com/in/jacob-metoyer-15b701352)**
