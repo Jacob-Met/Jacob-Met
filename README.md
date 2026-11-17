@@ -2,7 +2,7 @@
 
 ## Jacob Metoyer
 
-**Researcher & Founder of [HAMON](https://hamon.works/)** · CS + physics at Cal State Long Beach (biology minor), BUILD Scholar.
+**Researcher & Founder of [HAMON](https://hamon.works/)** (Hamon Unbound LLC) · CS + physics at Cal State Long Beach (biology minor), BUILD Scholar.
 
 I am a researcher first and foremost: I ask how we observe a system, test an idea, and learn from what doesn't fit. My independent frontier lab **[Hamon](https://hamon.works/)** (*Tools for AI. Experiences for people.*) builds multi-agent coordination planes, compounding procedural memory, deterministic simulation engines, and automated verification systems—alongside collaborative academic work in human movement and neurobiology.
 
@@ -10,11 +10,11 @@ Checks come before claims: runnable demos, public source where possible, and exp
 
 ### Hamon Research & Systems
 
-- **[Renpō](https://hamon.works/#tools)** *(private)*: Distributed multi-agent coordination plane and execution substrate directing 120–150+ concurrent frontier agents daily across engines, worlds, and open-source software with visual and deterministic verification gates.
-- **[HAMON Engine](https://hamon.works/#tools)** *(private)*: Rust + WebGPU / Vulkan / Metal / UE 5.8 engine built natively for autonomous agents and players—typed ECS commands, parametric architecture, sewn garments, physical-modeling waveguide audio, Rapier physics, and deterministic replay.
+- **[Renpō, Togishi & ABBA](https://hamon.works/#tools)** *(private)*: Distributed multi-agent coordination plane and execution substrate directing 120–150+ concurrent frontier agents daily across engines, worlds, and open-source software with visual and deterministic verification gates.
+- **[HAMON Engine](https://hamon.works/#tools)** *(private)*: 100% pure native Rust engine (WebGPU · Vulkan · Metal, OpenXR VR / AR, Cranelift JIT) built for autonomous agents and players—typed ECS commands, parametric architecture, sewn garments, physical-modeling waveguide audio, Rapier physics, and deterministic replay.
 - **Compounding Procedural Memory & Model Research**: Investigating how autonomous agents revise, retain, and generalize procedural memory (`hamon-memory-research`) and test new model representations (`hamon-model-research`).
-- **[Operation WOWKILLER: The Hearth](https://tornadozw.itch.io/operation-wowkiller)**: Persistent simulated world across Ashmere, Saltwake, and Far Valley (Unreal Engine 5.8 + Rust with sewn garments, physical waveguide audio, and live multiplayer sync on `world.hamon.works`).
-- **[Slipstream](https://hamon.works/#experiences)**: Live geolocation-aided 3D street reconstruction and spatial co-presence.
+- **[Operation WOWKILLER: The Hearth](https://tornadozw.itch.io/operation-wowkiller)**: Persistent simulated world across Ashmere, Saltwake, and Far Valley (sewn garments, physical waveguide audio, and live multiplayer sync on `world.hamon.works`).
+- **[Slipstream](https://hamon.works/#experiences)**: Live geolocation-aided 3D street reconstruction and spatial co-presence: solo or party Earth component reconstruction on Quest VR, phone AR and Meta glasses.
 - **[Kernel Garden](https://jacobmetoyer.com/research/#kernel-garden)**: Automated GPU kernel evolution—generate competing CUDA kernels, run on real hardware, and drop any candidate that fails independent numerical checks.
 - **[WORLDLAW](https://github.com/Jacob-Met/worldlaw)** & **[NULLGARDEN](https://github.com/Jacob-Met/nullgarden)**: Causal/compositional model discovery and executable negative controls for scientific ML.
 
