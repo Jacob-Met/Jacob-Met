@@ -8,6 +8,16 @@ I am a researcher first and foremost: I ask how we observe a system, test an ide
 
 Checks come before claims: runnable demos, public source where possible, and explicit limits.
 
+### HAMON Works (刃文) — Unified Studio & Storefront
+
+<a href="https://hamon.works/"><img alt="HAMON Works — Tools for AI. Experiences for people." src="./assets/hamon-works-banner.png" width="100%"></a>
+
+**[HAMON Works (刃文)](https://hamon.works/)** is the unified public studio of **Hamon Unbound LLC** (*Tools for AI. Experiences for people.*) — bringing together our games, 3D/Blender & CAD tools, original serialized fiction, soundtracks, and multi-agent systems (**[Gunzu by HAMON](https://gunzu.app/)**):
+
+- **Playable Worlds & Free Vault:** Browser-playable games, interactive worlds, and weekly free drops at **[hamon.works](https://hamon.works/)**
+- **3D, Blender & Maker Tools:** Zero-bloat Blender extensions, multi-LOD PBR kits, and manifold-verified CAD bundles (up to 75% off direct) at **[hamon.works](https://hamon.works/)**
+- **Fiction, Comics & OSTs:** Early chapters (1 week ahead) and lossless scores at **[hamon.works](https://hamon.works/)**
+
 ### Hamon Research & Systems
 
 - **[Renpō, Togishi & ABBA](https://hamon.works/#tools)** *(private)*: Distributed multi-agent coordination plane and execution substrate directing 120–150+ concurrent frontier agents daily across engines, worlds, and open-source software with visual and deterministic verification gates.
