@@ -2,7 +2,7 @@
 
 ## Jacob Metoyer — Founder & Chief Architect, [HAMON 刃文](https://hamon.works)
 
-**Long Beach, CA** · Physics & CS Researcher at CSULB (NIH BUILD Scholar) · **[hamon.works](https://hamon.works)** · **[LinkedIn](https://www.linkedin.com/in/jacobmetoyer/)** · **[X (@HamonUnbound)](https://x.com/HamonUnbound)** · **[YouTube](https://www.youtube.com/@HamonWorks)** · **[Hugging Face](https://huggingface.co/jpmetoyer)** · **[jacob@hamon.works](mailto:jacob@hamon.works)**
+**Long Beach, CA** · Physics & CS Researcher at CSULB (NIH BUILD Scholar) · **[hamon.works](https://hamon.works)** · **[LinkedIn](https://www.linkedin.com/in/jacobmetoyer/)** · **[X (@HamonUnbound)](https://x.com/HamonUnbound)** · **[YouTube](https://www.youtube.com/@HamonWorks)** · **[Hugging Face](https://huggingface.co/jpmetoyer)** · **[ORCID](https://orcid.org/0009-0004-7056-1791)** · **[jacob@hamon.works](mailto:jacob@hamon.works)**
 
 **[HAMON 刃文](https://hamon.works)** *(Hamon Unbound LLC — "Hardness at the edge. Resilience in the spine.")* builds self-verifying multi-agent execution infrastructure, mechanized Lean 4 / TLA+ formal soundness gates (`3,225+` zero-`sorry` theorems across compilers, distributed consensus, and GPU kernels), deterministic capability sandboxes, and real-time continuum physics & 3D simulation—where executable verification gates and negative controls come before claims.
 
@@ -40,4 +40,4 @@
 
 ---
 
-**[Start an Inquiry](https://hamon.works/inquire)** · **[hamon.works](https://hamon.works)** · **[LinkedIn](https://www.linkedin.com/in/jacobmetoyer/)** · **[X (@HamonUnbound)](https://x.com/HamonUnbound)** · **[YouTube](https://www.youtube.com/@HamonWorks)** · **[Hugging Face](https://huggingface.co/jpmetoyer)** · **[jacob@hamon.works](mailto:jacob@hamon.works)**
+**[Start an Inquiry](https://hamon.works/inquire)** · **[hamon.works](https://hamon.works)** · **[LinkedIn](https://www.linkedin.com/in/jacobmetoyer/)** · **[X (@HamonUnbound)](https://x.com/HamonUnbound)** · **[YouTube](https://www.youtube.com/@HamonWorks)** · **[Hugging Face](https://huggingface.co/jpmetoyer)** · **[ORCID (0009-0004-7056-1791)](https://orcid.org/0009-0004-7056-1791)** · **[jacob@hamon.works](mailto:jacob@hamon.works)**
